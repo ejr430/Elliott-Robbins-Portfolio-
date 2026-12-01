@@ -286,8 +286,8 @@ body {
 }
 
 .cert-image-gallery img.rocket-image {
-    width: min(100%, 520px);
-    height: 650px;
+    width: min(100%, 700px);
+    height: 900px;
     margin: 0 auto;
     aspect-ratio: auto;
     object-fit: contain;
@@ -448,6 +448,6 @@ body {
     }
 
     .cert-image-gallery img.rocket-image {
-        height: 520px;
+        height: 650px;
     }
 }
